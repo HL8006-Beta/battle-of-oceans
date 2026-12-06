@@ -1,0 +1,6 @@
+{
+  "name": "USS Colorado (BB-45) 3D Naval Simulator",
+  "description": "Interactive 3D Colorado-class dreadnought battleship in React and Three.js featuring articulated 16-inch turrets, ripple broadside salvos, Gerstner ocean waves, and multi-stage rigid-body sinking physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
